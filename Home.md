@@ -82,4 +82,13 @@ Este es el widget para mostrar el status de las ordenes
 
 ***
 
+## 🛸 Datos iniciales para la base de datos
+Para poder iniciar el sitio web o la Web API, la base de datos debe contener al menos los siguiente registros en las siguiente tablas
+- Nombre de la base de datos: **"LaEsperanza"** es el nombre por default, pero se puede usar cualquiera, esto se indica en la cadena de conexión.
+- **Roles:** En la tabla de roles se debe tener al menos un Rol, p.e "Administrador"
+- **Users:** El usuario principal o super administrador será el primer usuario, dado que la creación de usuarios está bajo restricción en la aplicación, el primer usuario se debe generar con un script de sql o realizar la inserción de forma manual, todo los campos son requeridos, unicamente el campo de password será un campo diferente ya que por seguridad se usa un HASH, pero se puede crear el registro con cualquier cadena de texto simple (p.e "aaa") solo para poder realizar la inserción del registro. Posteriormente se puede iniciar el sitio web y usar la opción de "olvide mi contraseña" la cual te permitirá cambiar la contraseña por una con HASH y actualizarla apropiadamente en la BD.
+- **States & Countries:** Inicialmente se penso para una aplicación multinacional y multiregion pero al menos debe haber 1 registro en estas dos tablas para poder registrar a los clientes.
+
+***
+
 Una vez establecidos todos estos valores en sus respectivas configuraciones entonces, ya se podrá correr cualquiera de los 3 proyectos.
